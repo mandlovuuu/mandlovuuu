@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi I'm MaNdlovu
+IT student from South Africa, working towards her career as a data scientst 
 
-<!--
-**mandlovuuu/mandlovuuu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me 
+-Completed my Highr Certificate in IT at Richfield
+-Starting my BSC in IT next 
+-Learning python(finished PRO500 module)
 
-Here are some ideas to get you started:
+## What im working on 
+-Building portfolio projects 
+-Getting better at Python and days analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#Skills 
+Python • Web Design • HTML/CSS • Problem solving 
+
+#Lets connect
+
+
